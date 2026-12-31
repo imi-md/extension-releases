@@ -1,0 +1,62 @@
+{
+  "name": "imi.md AI Markdown & Citation Archiver",
+  "slug": "imi-md-chrome-extension",
+  "version": "0.2.1",
+  "manifestVersion": 3,
+  "releasedAt": "2026-12-31T03:40:00Z",
+  "homepage": "https://imi.md/extension",
+  "localWorkbench": "https://imi.md/local",
+  "privacyPolicy": "https://imi.md/privacy",
+  "supportUrl": "https://imi.md/faq",
+  "minimumChromiumVersion": 114,
+  "compatibleBrowsers": [
+    "Google Chrome",
+    "Microsoft Edge",
+    "Brave",
+    "Arc",
+    "Vivaldi",
+    "Chromium"
+  ],
+  "supportedUiLanguages": [
+    "en",
+    "zh-CN",
+    "zh-TW",
+    "ja",
+    "ko",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "nl",
+    "pl"
+  ],
+  "artifacts": {
+    "versionedZip": {
+      "filename": "imi-md-chrome-extension-v0.2.1.zip",
+      "url": "https://github.com/imi-md/extension-releases/releases/download/v0.2.1/imi-md-chrome-extension-v0.2.1.zip",
+      "bytes": 2674214,
+      "entries": 138,
+      "sha256": "9809babedbcd5dfac1f9d5103089b2b74c1fdb61b59554f5830083d2b4746012"
+    },
+    "evergreenLatestZip": {
+      "filename": "imi-md-chrome-extension-latest.zip",
+      "url": "https://github.com/imi-md/extension-releases/releases/latest/download/imi-md-chrome-extension-latest.zip",
+      "bytes": 2674214,
+      "entries": 138,
+      "sha256": "9809babedbcd5dfac1f9d5103089b2b74c1fdb61b59554f5830083d2b4746012"
+    },
+    "checksums": {
+      "filename": "SHA256SUMS.txt",
+      "url": "https://github.com/imi-md/extension-releases/releases/download/v0.2.1/SHA256SUMS.txt"
+    }
+  },
+  "securityGuarantees": {
+    "remoteCode": false,
+    "externalCdn": false,
+    "bundledKatexFonts": 20,
+    "isolatedMermaidSandbox": true,
+    "localFileOfflineZeroTelemetry": true,
+    "localSecretScanner": true
+  }
+}
