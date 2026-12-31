@@ -1,19 +1,19 @@
 <div align="center">
-  <img src="./assets/icon-128.png" width="88" height="88" alt="imi.md icon" />
+  <img src="../assets/icon-128.png" width="88" height="88" alt="imi.md icon" />
   <h1>imi.md AI 對話歸檔與本機 Markdown 閱讀器</h1>
   <p><strong>一鍵歸檔 Gemini、ChatGPT、Claude 與 Perplexity 對話及學術引用，並離線渲染本機 Markdown 檔案，支援公式、圖表與 PDF 匯出。</strong></p>
   <p>
-    <a href="./README.md">English</a> · <a href="./README.zh-CN.md">简体中文</a> · <strong>繁體中文</strong> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.de.md">Deutsch</a><br/><a href="./README.fr.md">Français</a> · <a href="./README.es.md">Español</a> · <a href="./README.it.md">Italiano</a> · <a href="./README.pt-BR.md">Português (BR)</a> · <a href="./README.pt-PT.md">Português (PT)</a> · <a href="./README.nl.md">Nederlands</a> · <a href="./README.pl.md">Polski</a>
+    <a href="../README.md">English</a> · <a href="./README.zh-CN.md">简体中文</a> · <strong>繁體中文</strong> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.de.md">Deutsch</a><br/><a href="./README.fr.md">Français</a> · <a href="./README.es.md">Español</a> · <a href="./README.it.md">Italiano</a> · <a href="./README.pt-BR.md">Português (BR)</a> · <a href="./README.pt-PT.md">Português (PT)</a> · <a href="./README.nl.md">Nederlands</a> · <a href="./README.pl.md">Polski</a>
   </p>
   <p>
     <a href="https://github.com/imi-md/extension-releases/releases/latest">最新生產發佈包 (<code>v0.2.1</code>)</a> ·
-    <a href="./SECURITY.md">權限與隱私安全說明</a> ·
+    <a href="../SECURITY.md">權限與隱私安全說明</a> ·
     <a href="https://imi.md/extension?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw">官方網站</a> ·
     <a href="https://imi.md/local?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw">免註冊線上工作台 (/local)</a>
   </p>
 </div>
 
-![imi.md AI 對話歸檔與本機 Markdown 閱讀器](./assets/zh_TW/promo-marquee-1400x560.png)
+![imi.md AI 對話歸檔與本機 Markdown 閱讀器](../assets/zh_TW/promo-marquee-1400x560.png)
 
 ---
 
@@ -58,7 +58,7 @@ Expand-Archive -Path .\imi-md-chrome-extension-v0.2.1.zip -DestinationPath "$HOM
 
 ## 二、圖文分步離線安裝教學（Chrome / Edge 通用）
 
-![Step 1](./assets/zh_TW/tutorial-step1-install.png)
+![Step 1](../assets/zh_TW/tutorial-step1-install.png)
 
 1. **解壓縮至固定資料夾**：將 `imi-md-chrome-extension-v0.2.1.zip` 解壓縮至固定本機目錄（如 `~/Extensions/imi-md` 或 `D:\Extensions\imi-md`），確認資料夾第一層直接包含 `manifest.json`，安裝後**請勿刪除該資料夾**。
 2. **開啟「開發人員模式」**：在瀏覽器開啟 `chrome://extensions`（或 Edge 的 `edge://extensions`），開啟右上角 **「開發人員模式」**。
@@ -70,7 +70,7 @@ Expand-Archive -Path .\imi-md-chrome-extension-v0.2.1.zip -DestinationPath "$HOM
 
 ## 三、開啟 `file://` 本機 `.md` 純離線高解析渲染教學（零網路連線）
 
-![Step 2](./assets/zh_TW/tutorial-step2-file-urls.png)
+![Step 2](../assets/zh_TW/tutorial-step2-file-urls.png)
 
 1. 在 `chrome://extensions`（或 `edge://extensions`）點擊 **imi.md** 卡片上的 **「詳細資料」**。
 2. 向下捲動並開啟 **「允許存取檔案網址」**（Edge 為勾選 **「允許存取檔案 URL」**）。
@@ -82,11 +82,11 @@ Expand-Archive -Path .\imi-md-chrome-extension-v0.2.1.zip -DestinationPath "$HOM
 
 | 100% 離線本機 Markdown 閱讀器與工作台 | 四大 AI 平台高保真歸檔與學術引用卡片 |
 | :---: | :---: |
-| ![100% 離線本機 Markdown 閱讀器與工作台](./assets/zh_TW/screenshot-2-local-markdown.png) | ![四大 AI 平台高保真歸檔與學術引用卡片](./assets/zh_TW/screenshot-3-ai-capture.png) |
+| ![100% 離線本機 Markdown 閱讀器與工作台](../assets/zh_TW/screenshot-2-local-markdown.png) | ![四大 AI 平台高保真歸檔與學術引用卡片](../assets/zh_TW/screenshot-3-ai-capture.png) |
 
 | 工具列控制面板（內建 12 種介面語言） | 跨平台歷史對話批次同步工作台 |
 | :---: | :---: |
-| ![工具列控制面板（內建 12 種介面語言）](./assets/zh_TW/screenshot-4-popup.png) | ![跨平台歷史對話批次同步工作台](./assets/zh_TW/screenshot-5-batch-sync.png) |
+| ![工具列控制面板（內建 12 種介面語言）](../assets/zh_TW/screenshot-4-popup.png) | ![跨平台歷史對話批次同步工作台](../assets/zh_TW/screenshot-5-batch-sync.png) |
 
 imi.md AI 對話歸檔與本機 Markdown 閱讀器結合兩大核心流程：一鍵歸檔來自 Gemini、ChatGPT、Claude 與 Perplexity 的對話內容，以及在電腦本機離線高解析閱讀 Markdown 檔案。
 
@@ -135,7 +135,7 @@ imi.md AI 對話歸檔與本機 Markdown 閱讀器結合兩大核心流程：一
 - **Web & Extension Overview**: [https://imi.md/extension?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw](https://imi.md/extension?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw)
 - **Zero-Signup Local OPFS Workbench**: [https://imi.md/local?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw](https://imi.md/local?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw)
 - **Documentation & `rclone` WebDAV Guide**: [https://imi.md/docs?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw](https://imi.md/docs?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw)
-- **Security Architecture & Audit**: [`SECURITY.md`](./SECURITY.md) · [https://imi.md/security?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw](https://imi.md/security?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw)
-- **Changelog & SHA-256 Ledger**: [`CHANGELOG.md`](./CHANGELOG.md) · [`SHA256SUMS.txt`](./SHA256SUMS.txt)
+- **Security Architecture & Audit**: [`SECURITY.md`](../SECURITY.md) · [https://imi.md/security?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw](https://imi.md/security?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw)
+- **Changelog & SHA-256 Ledger**: [`CHANGELOG.md`](../CHANGELOG.md) · [`SHA256SUMS.txt`](../SHA256SUMS.txt)
 - **FAQ & Privacy Policy**: [https://imi.md/faq?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw](https://imi.md/faq?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw) · [https://imi.md/privacy?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw](https://imi.md/privacy?lang=zh-TW&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_zh_tw)
 - **Issues & Support**: [GitHub Issues](https://github.com/imi-md/extension-releases/issues) · **support@imi.md**

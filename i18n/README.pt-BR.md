@@ -1,19 +1,19 @@
 <div align="center">
-  <img src="./assets/icon-128.png" width="88" height="88" alt="imi.md icon" />
+  <img src="../assets/icon-128.png" width="88" height="88" alt="imi.md icon" />
   <h1>imi.md Arquivador IA Markdown e Citações</h1>
   <p><strong>Arquive conversas do Gemini, ChatGPT, Claude e Perplexity com citações e visualize arquivos Markdown offline com fórmulas e PDF.</strong></p>
   <p>
-    <a href="./README.md">English</a> · <a href="./README.zh-CN.md">简体中文</a> · <a href="./README.zh-TW.md">繁體中文</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.de.md">Deutsch</a><br/><a href="./README.fr.md">Français</a> · <a href="./README.es.md">Español</a> · <a href="./README.it.md">Italiano</a> · <strong>Português (BR)</strong> · <a href="./README.pt-PT.md">Português (PT)</a> · <a href="./README.nl.md">Nederlands</a> · <a href="./README.pl.md">Polski</a>
+    <a href="../README.md">English</a> · <a href="./README.zh-CN.md">简体中文</a> · <a href="./README.zh-TW.md">繁體中文</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.de.md">Deutsch</a><br/><a href="./README.fr.md">Français</a> · <a href="./README.es.md">Español</a> · <a href="./README.it.md">Italiano</a> · <strong>Português (BR)</strong> · <a href="./README.pt-PT.md">Português (PT)</a> · <a href="./README.nl.md">Nederlands</a> · <a href="./README.pl.md">Polski</a>
   </p>
   <p>
     <a href="https://github.com/imi-md/extension-releases/releases/latest">Versão mais recente (<code>v0.2.1</code>)</a> ·
-    <a href="./SECURITY.md">Segurança e permissões</a> ·
+    <a href="../SECURITY.md">Segurança e permissões</a> ·
     <a href="https://imi.md/extension?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br">Site oficial</a> ·
     <a href="https://imi.md/local?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br">Workbench Web sem cadastro (/local)</a>
   </p>
 </div>
 
-![imi.md Arquivador IA Markdown e Citações](./assets/pt_BR/promo-marquee-1400x560.png)
+![imi.md Arquivador IA Markdown e Citações](../assets/pt_BR/promo-marquee-1400x560.png)
 
 ---
 
@@ -58,7 +58,7 @@ Expand-Archive -Path .\imi-md-chrome-extension-v0.2.1.zip -DestinationPath "$HOM
 
 ## 2. Guia ilustrado de instalação offline (Chrome / Edge)
 
-![Step 1](./assets/pt_BR/tutorial-step1-install.png)
+![Step 1](../assets/pt_BR/tutorial-step1-install.png)
 
 1. **Extrair em uma pasta permanente**: Extraia `imi-md-chrome-extension-v0.2.1.zip` em uma pasta fixa (ex. `~/Extensions/imi-md`) contendo `manifest.json` na raiz (**não exclua esta pasta após instalar**).
 2. **Ativar o Modo do desenvolvedor**: Abra `chrome://extensions` (ou `edge://extensions`) e ative **«Modo do desenvolvedor»**.
@@ -70,7 +70,7 @@ Expand-Archive -Path .\imi-md-chrome-extension-v0.2.1.zip -DestinationPath "$HOM
 
 ## 3. Ativar leitura local `file://` de Markdown 100% offline (`0` chamadas de rede)
 
-![Step 2](./assets/pt_BR/tutorial-step2-file-urls.png)
+![Step 2](../assets/pt_BR/tutorial-step2-file-urls.png)
 
 1. Em `chrome://extensions` (ou `edge://extensions`), clique em **«Detalhes»** no cartão do **imi.md**.
 2. Ative a opção **«Permitir acesso aos URLs do arquivo»**.
@@ -82,11 +82,11 @@ Expand-Archive -Path .\imi-md-chrome-extension-v0.2.1.zip -DestinationPath "$HOM
 
 | Leitor e espaço Markdown local 100% offline | Arquivamento de IA (4 plataformas) e citações acadêmicas |
 | :---: | :---: |
-| ![Leitor e espaço Markdown local 100% offline](./assets/pt_BR/screenshot-2-local-markdown.png) | ![Arquivamento de IA (4 plataformas) e citações acadêmicas](./assets/pt_BR/screenshot-3-ai-capture.png) |
+| ![Leitor e espaço Markdown local 100% offline](../assets/pt_BR/screenshot-2-local-markdown.png) | ![Arquivamento de IA (4 plataformas) e citações acadêmicas](../assets/pt_BR/screenshot-3-ai-capture.png) |
 
 | Central de controle popup (12 idiomas integrados) | Sincronização histórica em lote multiplataforma |
 | :---: | :---: |
-| ![Central de controle popup (12 idiomas integrados)](./assets/pt_BR/screenshot-4-popup.png) | ![Sincronização histórica em lote multiplataforma](./assets/pt_BR/screenshot-5-batch-sync.png) |
+| ![Central de controle popup (12 idiomas integrados)](../assets/pt_BR/screenshot-4-popup.png) | ![Sincronização histórica em lote multiplataforma](../assets/pt_BR/screenshot-5-batch-sync.png) |
 
 imi.md Arquivador IA Markdown e Citações reúne dois fluxos essenciais em uma extensão leve: arquivamento em um clique no Gemini, ChatGPT, Claude e Perplexity, além de um leitor offline para arquivos Markdown no seu computador.
 
@@ -135,7 +135,7 @@ O `imi.md` rejeita formatos proprietários fechados: todas as notas permanecem a
 - **Web & Extension Overview**: [https://imi.md/extension?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br](https://imi.md/extension?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br)
 - **Zero-Signup Local OPFS Workbench**: [https://imi.md/local?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br](https://imi.md/local?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br)
 - **Documentation & `rclone` WebDAV Guide**: [https://imi.md/docs?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br](https://imi.md/docs?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br)
-- **Security Architecture & Audit**: [`SECURITY.md`](./SECURITY.md) · [https://imi.md/security?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br](https://imi.md/security?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br)
-- **Changelog & SHA-256 Ledger**: [`CHANGELOG.md`](./CHANGELOG.md) · [`SHA256SUMS.txt`](./SHA256SUMS.txt)
+- **Security Architecture & Audit**: [`SECURITY.md`](../SECURITY.md) · [https://imi.md/security?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br](https://imi.md/security?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br)
+- **Changelog & SHA-256 Ledger**: [`CHANGELOG.md`](../CHANGELOG.md) · [`SHA256SUMS.txt`](../SHA256SUMS.txt)
 - **FAQ & Privacy Policy**: [https://imi.md/faq?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br](https://imi.md/faq?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br) · [https://imi.md/privacy?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br](https://imi.md/privacy?lang=pt&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_pt_br)
 - **Issues & Support**: [GitHub Issues](https://github.com/imi-md/extension-releases/issues) · **support@imi.md**

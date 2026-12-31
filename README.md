@@ -3,7 +3,7 @@
   <h1>imi.md AI Markdown & Citation Archiver</h1>
   <p><strong>Archive Gemini, ChatGPT, Claude & Perplexity chats with citations, and preview local .md files offline with math, diagrams & PDF.</strong></p>
   <p>
-    <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a> · <a href="./README.zh-TW.md">繁體中文</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.de.md">Deutsch</a><br/><a href="./README.fr.md">Français</a> · <a href="./README.es.md">Español</a> · <a href="./README.it.md">Italiano</a> · <a href="./README.pt-BR.md">Português (BR)</a> · <a href="./README.pt-PT.md">Português (PT)</a> · <a href="./README.nl.md">Nederlands</a> · <a href="./README.pl.md">Polski</a>
+    <strong>English</strong> · <a href="./i18n/README.zh-CN.md">简体中文</a> · <a href="./i18n/README.zh-TW.md">繁體中文</a> · <a href="./i18n/README.ja.md">日本語</a> · <a href="./i18n/README.ko.md">한국어</a> · <a href="./i18n/README.de.md">Deutsch</a><br/><a href="./i18n/README.fr.md">Français</a> · <a href="./i18n/README.es.md">Español</a> · <a href="./i18n/README.it.md">Italiano</a> · <a href="./i18n/README.pt-BR.md">Português (BR)</a> · <a href="./i18n/README.pt-PT.md">Português (PT)</a> · <a href="./i18n/README.nl.md">Nederlands</a> · <a href="./i18n/README.pl.md">Polski</a>
   </p>
   <p>
     <a href="https://github.com/imi-md/extension-releases/releases/latest">Latest Release (<code>v0.2.1</code>)</a> ·

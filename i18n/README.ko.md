@@ -1,19 +1,19 @@
 <div align="center">
-  <img src="./assets/icon-128.png" width="88" height="88" alt="imi.md icon" />
+  <img src="../assets/icon-128.png" width="88" height="88" alt="imi.md icon" />
   <h1>imi.md AI 대화 아카이브 및 오프라인 Markdown 뷰어</h1>
   <p><strong>Gemini, ChatGPT, Claude, Perplexity 대화를 인용과 함께 저장하고, 로컬 Markdown 파일을 수식·다이어그램·PDF 내보내기로 오프라인 미리보기하세요.</strong></p>
   <p>
-    <a href="./README.md">English</a> · <a href="./README.zh-CN.md">简体中文</a> · <a href="./README.zh-TW.md">繁體中文</a> · <a href="./README.ja.md">日本語</a> · <strong>한국어</strong> · <a href="./README.de.md">Deutsch</a><br/><a href="./README.fr.md">Français</a> · <a href="./README.es.md">Español</a> · <a href="./README.it.md">Italiano</a> · <a href="./README.pt-BR.md">Português (BR)</a> · <a href="./README.pt-PT.md">Português (PT)</a> · <a href="./README.nl.md">Nederlands</a> · <a href="./README.pl.md">Polski</a>
+    <a href="../README.md">English</a> · <a href="./README.zh-CN.md">简体中文</a> · <a href="./README.zh-TW.md">繁體中文</a> · <a href="./README.ja.md">日本語</a> · <strong>한국어</strong> · <a href="./README.de.md">Deutsch</a><br/><a href="./README.fr.md">Français</a> · <a href="./README.es.md">Español</a> · <a href="./README.it.md">Italiano</a> · <a href="./README.pt-BR.md">Português (BR)</a> · <a href="./README.pt-PT.md">Português (PT)</a> · <a href="./README.nl.md">Nederlands</a> · <a href="./README.pl.md">Polski</a>
   </p>
   <p>
     <a href="https://github.com/imi-md/extension-releases/releases/latest">최신 릴리스 (<code>v0.2.1</code>)</a> ·
-    <a href="./SECURITY.md">보안 및 권한 안내</a> ·
+    <a href="../SECURITY.md">보안 및 권한 안내</a> ·
     <a href="https://imi.md/extension?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko">공식 웹사이트</a> ·
     <a href="https://imi.md/local?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko">무가입 웹 워크벤치 (/local)</a>
   </p>
 </div>
 
-![imi.md AI 대화 아카이브 및 오프라인 Markdown 뷰어](./assets/ko/promo-marquee-1400x560.png)
+![imi.md AI 대화 아카이브 및 오프라인 Markdown 뷰어](../assets/ko/promo-marquee-1400x560.png)
 
 ---
 
@@ -58,7 +58,7 @@ Expand-Archive -Path .\imi-md-chrome-extension-v0.2.1.zip -DestinationPath "$HOM
 
 ## 2. 그림으로 보는 오프라인 설치 가이드 (Chrome / Edge 공통)
 
-![Step 1](./assets/ko/tutorial-step1-install.png)
+![Step 1](../assets/ko/tutorial-step1-install.png)
 
 1. **영구적인 고정 폴더에 압축 해제**: `imi-md-chrome-extension-v0.2.1.zip`을 `~/Extensions/imi-md` 등 삭제되지 않는 고정 폴더에 풀고 바로 아래에 `manifest.json`이 있는지 확인하세요(**설치 후 폴더를 삭제하지 마세요**).
 2. **개발자 모드 켜기**: 주소창에 `chrome://extensions`(Edge는 `edge://extensions`)를 입력하고 우측 상단 **"개발자 모드"**를 켭니다.
@@ -70,7 +70,7 @@ Expand-Archive -Path .\imi-md-chrome-extension-v0.2.1.zip -DestinationPath "$HOM
 
 ## 3. `file://` 로컬 `.md` 완전 오프라인 렌더링 켜기 (네트워크 요청 0)
 
-![Step 2](./assets/ko/tutorial-step2-file-urls.png)
+![Step 2](../assets/ko/tutorial-step2-file-urls.png)
 
 1. `chrome://extensions`(또는 `edge://extensions`)에서 **imi.md** 카드의 **"세부정보"**를 클릭합니다.
 2. 아래로 스크롤하여 **"파일 URL에 대한 액세스 허용"** 스위치를 켭니다.
@@ -82,11 +82,11 @@ Expand-Archive -Path .\imi-md-chrome-extension-v0.2.1.zip -DestinationPath "$HOM
 
 | 100% 오프라인 로컬 Markdown 리더 및 워크스페이스 | 4대 AI 대화 고정밀 아카이빙 및 학술 인용 카드 |
 | :---: | :---: |
-| ![100% 오프라인 로컬 Markdown 리더 및 워크스페이스](./assets/ko/screenshot-2-local-markdown.png) | ![4대 AI 대화 고정밀 아카이빙 및 학술 인용 카드](./assets/ko/screenshot-3-ai-capture.png) |
+| ![100% 오프라인 로컬 Markdown 리더 및 워크스페이스](../assets/ko/screenshot-2-local-markdown.png) | ![4대 AI 대화 고정밀 아카이빙 및 학술 인용 카드](../assets/ko/screenshot-3-ai-capture.png) |
 
 | 도구 모음 제어판 (12개 언어 UI 내장) | 크로스 플랫폼 대화 기록 일괄 동기화 |
 | :---: | :---: |
-| ![도구 모음 제어판 (12개 언어 UI 내장)](./assets/ko/screenshot-4-popup.png) | ![크로스 플랫폼 대화 기록 일괄 동기화](./assets/ko/screenshot-5-batch-sync.png) |
+| ![도구 모음 제어판 (12개 언어 UI 내장)](../assets/ko/screenshot-4-popup.png) | ![크로스 플랫폼 대화 기록 일괄 동기화](../assets/ko/screenshot-5-batch-sync.png) |
 
 imi.md AI 대화 아카이브 및 오프라인 Markdown 뷰어는 Gemini, ChatGPT, Claude, Perplexity 대화의 원클릭 아카이빙과 로컬 Markdown 파일 오프라인 뷰어를 하나의 가벼운 확장 프로그램으로 통합했습니다.
 
@@ -135,7 +135,7 @@ imi.md AI 대화 아카이브 및 오프라인 Markdown 뷰어는 Gemini, ChatGP
 - **Web & Extension Overview**: [https://imi.md/extension?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko](https://imi.md/extension?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko)
 - **Zero-Signup Local OPFS Workbench**: [https://imi.md/local?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko](https://imi.md/local?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko)
 - **Documentation & `rclone` WebDAV Guide**: [https://imi.md/docs?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko](https://imi.md/docs?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko)
-- **Security Architecture & Audit**: [`SECURITY.md`](./SECURITY.md) · [https://imi.md/security?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko](https://imi.md/security?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko)
-- **Changelog & SHA-256 Ledger**: [`CHANGELOG.md`](./CHANGELOG.md) · [`SHA256SUMS.txt`](./SHA256SUMS.txt)
+- **Security Architecture & Audit**: [`SECURITY.md`](../SECURITY.md) · [https://imi.md/security?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko](https://imi.md/security?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko)
+- **Changelog & SHA-256 Ledger**: [`CHANGELOG.md`](../CHANGELOG.md) · [`SHA256SUMS.txt`](../SHA256SUMS.txt)
 - **FAQ & Privacy Policy**: [https://imi.md/faq?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko](https://imi.md/faq?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko) · [https://imi.md/privacy?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko](https://imi.md/privacy?lang=ko&utm_source=github&utm_medium=release_repo&utm_campaign=extension_releases_ko)
 - **Issues & Support**: [GitHub Issues](https://github.com/imi-md/extension-releases/issues) · **support@imi.md**
